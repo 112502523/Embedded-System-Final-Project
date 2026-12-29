@@ -232,6 +232,3 @@ Camera ready for next visitor.
 - [Arduino-ESP32 Wi-Fi API](https://docs.espressif.com/projects/arduino-esp32/en/latest/libraries/wifi.html)
 - [Discord Webhook Documentation](https://docs.discord.com/developers/resources/webhook)
 
----
-
-本文件以工作區的 `VisitorAlert_Discord_PIR_Hold.ino` 版本為準。若實際燒錄程式已修改接腳、感測門檻或重連機制，請同步更新本文件。
